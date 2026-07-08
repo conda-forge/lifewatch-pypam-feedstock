@@ -1,7 +1,8 @@
 schema_version: 1
 
 context:
-  version: 0.4.0
+  python_min: "3.11"
+  version: 1.0.0
 
 package:
   name: lifewatch-pypam
@@ -9,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/l/lifewatch-pypam/lifewatch_pypam-${{ version }}.tar.gz
-  sha256: db39dca334ccf6e031beef306c61953740ab1ef7b95cdc471bd1bed4b37d2ec4
+  sha256: 514ccb02955f7a465cf712f801b240b05ba1523fb1e74a1ce46ef7863b07a530
 
 build:
   number: 0
@@ -34,13 +35,11 @@ requirements:
     - scikit-learn >=1.2.2,<2.0.0
     - python-dateutil >=2.8.2,<3.0.0
     - xarray 2023.8.0.*
-    - pyhydrophone >=0.2.0
+    - pyhydrophone >=0.4.0
     - netcdf4 >=1.6.4,<2.0.0
     - syrupy >=4.0.4,<5.0.0
     - scikit-maad >=1.4.3,<2.0.0
     - openpyxl >=3.1.5,<4.0.0
-    - pvlib-python <0.12.0,>=0.11.0
-    - dask-core <2024.0.0,>=2023.0.0
   run_constraints:
     - pvlib-python >=0.11.0,<0.12.0
     - dask-core >=2023.0.0,<2024.0.0
